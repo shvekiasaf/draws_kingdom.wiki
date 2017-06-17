@@ -1,3 +1,3 @@
 Welcome to the draws_kingdom wiki!
 
-Feature documentation
+* [Features](https://github.com/shvekiasaf/draws_kingdom/wiki/Features)
