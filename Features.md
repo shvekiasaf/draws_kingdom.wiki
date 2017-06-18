@@ -2,9 +2,12 @@
 
 **League Points Difference:** Calculate the difference in points between the teams for the current game
 
-**Draw percentage:** Yeshi
+**Draw Percentage:** The generator calculates the draw ratio for each team, and grades each game by the average of both team ratios
 
-?
+**Scoring Distance:** grades games by the difference between the average scoring of home and away teams, based on the history of home and away scoring
+
+Other ideas:
+**Month** 
 
 
 
