@@ -1,6 +1,6 @@
-**Distance From Leader:** Calculate the point distance of the teams from the leader, take an average of them, and divide by the season week.
+**Distance From Leader:** Calculates the point distance of the teams from the leader, take an average of them, and divide by the season week.
 
-**League Points Difference:** Calculate the difference in points between the teams for the current game
+**League Points Difference:** Calculates the difference in points between the teams for the current game
 
 **Draw Percentage:** The generator calculates the draw ratio for each team, and grades each game by the average of both team ratios
 
